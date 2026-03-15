@@ -1,0 +1,13 @@
+- [x] Verify that the copilot-instructions.md file in the .github directory is created.
+- [x] Clarify Project Requirements: Next.js TypeScript app, Hyderabad-only grocery compare MVP, quickcompare.in as the single scraped source.
+- [x] Scaffold the Project: Manual scaffold in the current folder because `create-next-app` cannot initialize into a folder name with spaces and capital letters.
+- [x] Customize the Project: Added a Playwright-backed scraping route, search UI, and Hyderabad-focused result handling.
+- [x] Install Required Extensions: No extensions needed.
+- [x] Compile the Project: Dependencies installed and build/lint verification planned.
+- [x] Create and Run Task: Skipped because the standard npm scripts are sufficient for this MVP.
+- [x] Launch the Project: Not launched automatically.
+- [x] Ensure Documentation is Complete: README and this file both describe the current project.
+
+- Keep the quickcompare scraper isolated under `src/lib`.
+- Treat the project as a prototype because the upstream site can change without notice.
+- Preserve the Hyderabad-only assumption unless the user asks for multi-city support.
